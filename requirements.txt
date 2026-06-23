@@ -1,0 +1,21 @@
+# MailFlow Email Client - Python Dependencies
+# Computer Networks Project - Fall 2025
+# Alexandria National University
+
+# --- Required External Packages ---
+plyer>=2.1.0          # Cross-platform desktop notifications (push notifications)
+
+# --- Python Standard Library (No installation needed) ---
+# smtplib             # SMTP protocol client (sending emails)
+# imaplib             # IMAP protocol client (receiving emails)
+# email               # Email parsing and creation
+# ssl                 # TLS/SSL encryption wrapper
+# socket              # Low-level networking interface
+# tkinter             # GUI toolkit (usually bundled with Python)
+# getpass             # Secure password input
+# datetime            # Date and time operations
+# time                # Time measurement for performance metrics
+
+# --- Optional for Development ---
+# wireshark           # Packet capture and analysis (external tool, not pip-installable)
+# smtp4dev            # Local testing SMTP/IMAP server (external tool, not pip-installable)
